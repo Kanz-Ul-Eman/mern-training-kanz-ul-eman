@@ -3,7 +3,7 @@
 The Product List feature displays all available products in a simple and organized manner.
 Each product should show its name, price, category, and availability status.
 Users can easily browse products without opening individual product pages.
-The list should support future filtering and sorting options.
+The list should support searching and sorting by multiple criteria.
 Products should be displayed in a clean and readable layout.
 Each product card should provide basic information only.
 Clicking a product can later navigate to its detailed page.
